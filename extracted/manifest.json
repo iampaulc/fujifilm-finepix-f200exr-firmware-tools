@@ -1,0 +1,8 @@
+{
+  "source": "FPUPDATE.DAT",
+  "sha256": "fc910d895f2a565a5c77aeba7ec41c821047a602491efa18b109316fae8115ed",
+  "kind": 3,
+  "version": "1.32",
+  "payloadOffsetHex": "0x240",
+  "decryptedSize": 13304208
+}
